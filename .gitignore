@@ -1,0 +1,21 @@
+# Build outputs
+/build/
+/firmware/
+/out/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+*~

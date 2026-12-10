@@ -1,0 +1,16 @@
+建议环境（已验证组合）
+
+Arduino IDE: 2.x
+Arduino CLI: 1.4.1
+Board package: esp32 by Espressif Systems 3.3.12
+Board/FQBN: ESP32 Dev Module / esp32:esp32:esp32
+Upload speed: 115200
+
+Libraries:
+OneWire 2.3.8
+DallasTemperature 4.0.6
+Adafruit SSD1306 2.5.17
+Adafruit GFX Library 1.12.6
+Adafruit BusIO 1.17.4
+
+Arduino IDE 的“库管理器”可按上述名称搜索并安装。
